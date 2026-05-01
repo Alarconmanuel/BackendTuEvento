@@ -1,4 +1,4 @@
-package com.tuevento.tuevento;
+package com.tuevento;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

@@ -1,4 +1,4 @@
-package com.tuevento.tuevento;
+package com.tuevento;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
